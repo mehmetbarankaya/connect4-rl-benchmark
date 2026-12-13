@@ -39,7 +39,7 @@ Q-tablo (`.pkl`) ve 1 milyon bölümlük eğitim geçmişi (`history.json`) dosy
 
 ## Kurulum ve Karşılaştırmayı Tekrar Çalıştırma
 ```bash
-git clone https://
+git clone https://github.com/mehmetbarankaya/connect4-rl-benchmark.git
 cd connect4-rl-benchmark
 pip install -r requirements.txt
 ```
